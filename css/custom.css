@@ -1,17 +1,17 @@
-/* Accent: Meta blue #0064e0 (5.4:1 on white), used for small accents only (name
-   initials, bullets, course codes, badges, profile icons, favicon). styles.css ships
+/* Accent: UT Austin burnt orange #bf5700, used for small accents only (first
+   name, bullets, course codes, badges, profile icons, favicon). styles.css ships
    `a { color: blue }` with a `#e6b301` hover (~1.9:1 on white); here body links stay
-   near-black with a blue-tinted hairline underline and turn blue on hover/focus. */
+   near-black with an orange-tinted hairline underline and turn burnt orange on hover/focus. */
 a,
 a:link {
   color: #111827;
 }
 .name-accent {
-  color: #0064e0;
+  color: #bf5700;
 }
 a:hover,
 a:focus {
-  color: #0064e0;
+  color: #bf5700;
   text-decoration: underline;
 }
 /* Inline links in text: hairline underline tinted with the accent */
@@ -20,7 +20,7 @@ a:focus {
 .page-section a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-decoration-color: rgba(0, 100, 224, 0.4);
+  text-decoration-color: rgba(191, 87, 0, 0.4);
   text-underline-offset: 3px;
 }
 .masthead-bio a:hover,
@@ -43,7 +43,7 @@ a:focus {
 }
 .research-list li::before {
   content: "\2022";
-  color: #0064e0;
+  color: #bf5700;
   font-weight: 700;
   display: inline-block;
   width: 1em;
@@ -133,7 +133,7 @@ ul.pub-list > li:first-child .cv-group-label {
 }
 .profile-link i {
   margin-right: 6px;
-  color: #0064e0;
+  color: #bf5700;
 }
 .profile-link:hover {
   text-decoration: underline;
@@ -258,7 +258,7 @@ ul.cv-list > li:first-child .cv-group-label {
   display: inline-block;
   min-width: 5.2em;
   margin-right: 0.5em;
-  color: #0064e0;
+  color: #bf5700;
   font-weight: 700;
 }
 
@@ -288,8 +288,8 @@ ul.cv-list > li:first-child .cv-group-label {
   padding: 1px 7px;
   border-radius: 2px;
   background: transparent;
-  color: #0064e0;
-  border: 1px solid #0064e0;
+  color: #bf5700;
+  border: 1px solid #bf5700;
   font-size: 0.7em;
   font-weight: 700;
   letter-spacing: 0.08em;
