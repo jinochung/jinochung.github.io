@@ -1,0 +1,226 @@
+\documentclass[11pt, letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.62in, top=0.55in, bottom=0.4in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{lmodern}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+
+% Colors & Links (shared with jinochung.github.io)
+\definecolor{primary}{HTML}{0064E0}
+\definecolor{muted}{RGB}{115, 115, 115}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    filecolor=primary,
+    urlcolor=primary,
+    pdftitle={Jino Chung - Curriculum Vitae},
+    pdfauthor={Jino Chung},
+}
+
+% Running header: name on every page after the first, page number in the footer.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\textit{Jino Chung}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\hyphenation{Communication Advertising Persuasion Empathy Sungkyunkwan}
+\emergencystretch=1.5em
+
+% Section Formatting
+\titleformat{\section}{\large\bfseries\color{primary}\uppercase}{}{0em}{}[\vspace{-0.5em}\rule{\textwidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{0.75em}{0.4em}
+
+\newcommand{\resumeItem}[4]{
+  \vspace{0.45em}\noindent
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill #4 \par
+}
+\newcommand{\resumeSubItem}[2]{
+  \vspace{0.25em}\noindent
+  \textbf{#1} \hfill #2 \par
+}
+% Publications: [J1]-style label in a fixed box, entry text in a hanging block.
+\newcounter{pubnum}
+\newcommand{\pubprefix}{J}
+\newlength{\publabelw}\setlength{\publabelw}{2.3em}
+\newcommand{\pubGroup}[2]{
+  \renewcommand{\pubprefix}{#2}\setcounter{pubnum}{0}
+  \vspace{0.6em}\noindent
+  {\bfseries\color{primary}#1} \par \vspace{0.05em}
+}
+\newcommand{\resumePub}[3]{
+  \stepcounter{pubnum}
+  \vspace{0.3em}\noindent
+  \makebox[\publabelw][l]{\small\color{muted}[\pubprefix\thepubnum]}%
+  \parbox[t]{\dimexpr\textwidth-\publabelw\relax}{\textbf{#1}\\ #2.
+    \if\relax\detokenize{#3}\relax\else\ \textit{#3}\fi}\par
+}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+% --- HEADER ---
+\begin{center}
+    {\Huge \textbf{Jino Chung}} \\[0.45em]
+    \href{mailto:jino9576@utexas.edu}{jino9576@utexas.edu} \quad|\quad
+    \href{https://jinochung.github.io}{jinochung.github.io} \quad|\quad
+    \href{https://scholar.google.com/citations?user=UqbWOz4AAAAJ&hl=en&oi=ao}{Google Scholar}
+\end{center}
+
+% --- EDUCATION ---
+\section*{Education}
+\resumeItem{The University of Texas at Austin (UT Austin)}{Austin, TX}
+{Ph.D. in Advertising \& Public Relations, Moody College of Communication}{2023 -- Present}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0.2em]
+    \item Dissertation: \textit{Emotional AI in Brand Communication: Emotion Type, Perceived Emotional Capacity, and Consumer Responses}
+    \item On the 2026--27 faculty job market.
+\end{itemize}
+
+\resumeItem{Sungkyunkwan University}{Seoul, South Korea}
+{M.A. in Social Psychology}{2020}
+
+\resumeItem{Hanyang University}{Seoul, South Korea}
+{B.A. in Sports Management (Minor in Sociology)}{2017}
+
+% --- RESEARCH INTERESTS ---
+\section*{Research Interests}
+Emotion in strategic communication, AI-mediated communication, persuasion and trust, mind perception and perceived emotional capacity, and consumer responses to emotional AI. My research draws on social identity and mind perception theories and primarily uses experiments and surveys to examine how beliefs about human distinctiveness and AI's emotional capacities shape communication processes.
+
+% --- EXPERIENCE ---
+\section*{Professional Experience}
+\resumeItem{Sungkyunkwan University}{Seoul, South Korea}
+{Data Analyst, Center for Teaching \& Learning}{Feb. 2022 -- Dec. 2022}
+
+\resumeItem{Asian Association of Social Psychology (AASP)}{}
+{Administrative Secretary}{Oct. 2020 -- Jan. 2021}
+
+\resumeItem{Korean Social and Personality Psychological Association (KSPPA)}{}
+{Administrative Secretary}{Jan. 2019 -- Nov. 2021}
+
+\resumeItem{Sungkyunkwan University}{Seoul, South Korea}
+{Administrative Assistant, BK21 Program, Social Psychology Lab}{Mar. 2019 -- Jul. 2020}
+
+% --- PUBLICATIONS ---
+\section*{Publications}
+\pubGroup{Journal Articles}{J}
+\resumePub{AI byline, human content: Exploring how source and message framing shape news perception}
+{\textbf{Jino Chung}, J. Lee}
+{Computers in Human Behavior, 179, 108949 (2026)}
+
+\resumePub{Effects of human vs.\ AI sources on cognitive and affective trust and public responses in crisis communication}
+{Y. Kim, H. Jin, H. Jang, \textbf{Jino Chung}}
+{Public Relations Review, 52, 102788 (2026)}
+
+\resumePub{Does AI-driven empathy work in healthcare marketing? The impact of cognitive and affective empathy in chatbots and the moderating role of illness type}
+{J. W. Kim, Y. Kim, \textbf{Jino Chung}}
+{Asia Marketing Journal, 28, 31--49 (2026)}
+
+\resumePub{Impact of leadership motivating language in CSA: Fostering employee support through psychological meaningfulness and perceived company--CSA value alignment}
+{Y. Kim, S. Meganck, \textbf{Jino Chung}}
+{International Journal of Business Communication (OnlineFirst, 2026)}
+
+\resumePub{The role of ingroup/outgroup membership of the empathizer in intergroup empathy: Emotional and behavioral consequences on the part of the target}
+{\textbf{Jino Chung}, H.-S. Choi}
+{Korean Journal of Social and Personality Psychology, 36, 187--207 (2022)}
+
+\pubGroup{Manuscripts Under Review}{U}
+\resumePub{Navigating hope and hopelessness: Effects of emotional states and construal level in health public service announcements}
+{\textbf{Jino Chung}, K. Pounders}
+{Second-round revise \& resubmit, Journal of Current Issues \& Research in Advertising}
+
+\resumePub{Label-Free Readout of Audio LLMs with an Independent Witness}
+{\textbf{Jino Chung}, \href{https://kyoungjunpark.github.io}{Kyoungjun Park}}
+{Under review}
+
+\pubGroup{Work in Progress}{W}
+\resumePub{When AI expresses emotion: The role of perceived human uniqueness in consumer responses to basic and socially complex emotions}
+{\textbf{Jino Chung}, K. Pounders}
+{Target: Journal of Computer-Mediated Communication}
+
+\resumePub{AI, human, or human--AI collaboration? How crisis response source and crisis type influence cognitive and affective trust and public responses}
+{\textbf{Jino Chung}, Y. Kim, H. Kim, J. Tao, H. Jin}
+{Target: Public Relations Review}
+
+\resumePub{Human-like versus character-like virtual representatives in CSR communication: Implications for trust building and organization--public relationships}
+{Y. Kim, Y. Ma, \textbf{Jino Chung}, J. Tao, H. Kim}
+{Target: Journal of Communication Management}
+
+\resumePub{Guilt appeals in persuasive communication: A systematic literature review and future research agenda}
+{K. Pounders, C. Hazel, \textbf{Jino Chung}}
+{Target: Journal of Advertising}
+
+% --- CONFERENCE PRESENTATIONS ---
+\section*{Conference Presentations}
+\pubGroup{Selected Presentations}{C}
+\resumePub{Source effects in crisis communication: Human, AI, and human--AI collaboration across crisis types}
+{\textbf{Jino Chung}, Y. Kim, H. Kim, J. Tao, H. Jin}
+{AEJMC Annual Conference, New Orleans, LA (Jul. 2026)}
+
+\resumePub{Beyond boundaries: Reimagining the sphere of Korean scholarship}
+{\textbf{Jino Chung} (panelist)}
+{Korean American Communication Association, Hawaii (Jan. 2026)}
+
+\resumePub{Emotional states and message framing in health advertising: Navigating hope and hopelessness}
+{\textbf{Jino Chung}, K. Pounders}
+{National Communication Association Annual Convention, Denver, CO (Nov. 2025)}
+
+\resumePub{Impact of leadership motivating language in CSA}
+{Y. Kim, S. Meganck, \textbf{Jino Chung}}
+{PRSA Educator's Academy Summit, Virtual Conference (Oct. 2025)}
+
+\resumePub{AI byline, human content: Exploring how source and content traits shape news perception}
+{\textbf{Jino Chung}, J. Lee}
+{International Communication Association Annual Conference, Denver, CO (Jun. 2025)}
+
+\resumePub{Evolving perspectives in public relations: A bibliometric analysis of gender and sexuality research since 1985}
+{E. Ciszek, \textbf{Jino Chung}}
+{International Communication Association Annual Conference, Denver, CO (Jun. 2025)}
+
+\resumePub{When does (or doesn't) empathy work in healthcare chatbots?}
+{J. Kim, Y. Kim, \textbf{Jino Chung}}
+{International Communication Association Annual Conference, Denver, CO (Jun. 2025)}
+
+\resumePub{Between human and virtual: How content framing and human-likeness shape perception of PLAVE}
+{\textbf{Jino Chung}, H. Kim}
+{Korean American Communication Association Annual Conference, Washington, DC (May 2025)}
+
+\resumePub{``You said you understand me but you don't!'': Empathy backfire in intergroup relations}
+{\textbf{Jino Chung}, H.-S. Choi}
+{Poster, Society for Personality and Social Psychology Annual Conference (Feb. 2021)}
+
+% --- AWARDS & HONORS ---
+\section*{Awards \& Honors}
+\resumeSubItem{Pic Wagner Endowed Graduate Fellowship \textnormal{-- \$1,000, UT Austin}}{2026}
+\resumeSubItem{Graduate Student Professional Development Award \textnormal{-- \$500, UT Austin}}{2025}
+\resumeSubItem{Provost/Moody Fellowship \textnormal{-- \$20,000, UT Austin}}{2023 -- 2027}
+\resumeSubItem{Academic Enrichment Award \textnormal{-- \$20,000, UT Austin}}{2023 -- 2027}
+
+% --- TEACHING ---
+\section*{Teaching}
+\resumeItem{The University of Texas at Austin}{Austin, TX}
+{Instructor of Record, ADV 319: Psychology of Advertising}{Spring 2026, Fall 2026}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0.2em]
+    \item Overall instructor rating: 4.6/5.0 (Spring 2026).
+\end{itemize}
+
+\resumeItem{The University of Texas at Austin}{Austin, TX}
+{Teaching Assistant}{2023 -- 2025}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0.2em]
+    \item ADV 353: Advertising and Public Relations Law and Ethics (Fall 2023, Spring 2024, Fall 2025)
+    \item ADV S378: Pop Star Activism (Summer 2024); ADV 339K: Digital Graphic Communication (Fall 2024)
+    \item ADV 339L: Brand Storytelling (Spring 2025); ADV F344K: Advertising Research (Summer 2025)
+\end{itemize}
+
+% --- SERVICE ---
+\section*{Service}
+\vspace{0.2em}
+\noindent \textbf{Academic Service:} Student Member, KACA Conference Subcommittee (Oct. 2024 -- Jan. 2027); Student Member, KACA--AEJMC Subcommittee (Jan. 2026 -- Aug. 2026) \\
+\textbf{Reviewing:} Journal of Advertising Doctoral Student Reviewer Training Program (2026); Korean American Communication Association Conference Reviewer (2026)
+
+\end{document}
