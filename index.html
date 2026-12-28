@@ -32,20 +32,51 @@
   <!-- Core theme CSS (includes Bootstrap)-->
   <link href="css/styles.css" rel="stylesheet" />
   <link href="css/custom.css" rel="stylesheet" />
+<style>
+/* Academic profile */
+body {color:#192e40;overflow-wrap:anywhere}
+header.masthead {background:#faf8f4;color:#192e40;border-bottom:1px solid #e3ded6}
+header.masthead .masthead-heading.name {font:normal clamp(2.8rem,5vw,4.5rem)/1.08 Georgia,serif;letter-spacing:-.04em;margin-bottom:1rem;text-transform:none}
+header.masthead .masthead-subheading {font:500 1.12rem/1.55 system-ui,sans-serif;margin-bottom:1rem}
+.masthead-bio {font:normal 1.19rem/1.6 Georgia,serif;margin:1rem auto;max-width:36rem}
+.job-market-box {background:none;border:0;padding:0;font-size:.91rem;color:#914000}
+.profile-icons {align-items:center;gap:.6rem 1rem}
+.profile-link {font:600 .98rem system-ui,sans-serif}
+a.profile-link[title^="Curriculum"] {background:#19364a;color:white;padding:.52rem .9rem;border-radius:4px}
+.profile img {max-width:100%;height:auto}
+.page-section {padding:3rem 0;border-bottom:1px solid #e2e6e9}
+.page-section h3.section-heading {font:bold 1.35rem/1.4 system-ui,sans-serif;letter-spacing:.08em;color:#19364a;margin-bottom:1.4rem}
+.section-heading svg,.section-heading i {display:none}
+.pub-title {font:600 1.12rem/1.45 system-ui,sans-serif}
+#teaching .cv-list>li:nth-child(3) .cv-sub,summary {color:#914000;font-weight:600}
+summary {cursor:pointer}
+:focus-visible {outline:3px solid #bf5700;outline-offset:4px}
+@media(min-width:768px){
+ header.masthead .col-md-7 {text-align:left}
+ .profile-icons,.job-market-box {justify-content:flex-start}
+ .job-market-box,.masthead-bio {margin-left:0}
+}
+@media(max-width:767px){
+ header.masthead .profile {order:-1;margin-bottom:1rem}
+ header.masthead .profile img {width:130px;height:130px;object-fit:cover;object-position:center 25%;border-radius:50%;margin:0}
+ .page-section {padding:2rem 0}
+ .cv-row {flex-wrap:wrap}
+}
+</style>
 </head>
 <body id="page-top">
   <!-- Navigation-->
   <nav class="navbar navbar-expand-lg navbar-grey fixed-top" id="mainNav">
     <div class="container">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top"><i class="fas fa-home"></i></a><button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">Menu<i class="fas fa-bars ml-1"></i></button>
+      <a aria-label="Home" class="navbar-brand js-scroll-trigger" href="#page-top"><i class="fas fa-home"></i></a><button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">Menu<i class="fas fa-bars ml-1"></i></button>
 
       <div class="collapse navbar-collapse" id="navbarResponsive">
         <ul class="navbar-nav text-uppercase ml-auto">
-          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#news">news</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#research">research</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#teaching">teaching</a></li>
+          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#news">news</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">education</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">experience</a></li>
-          <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#teaching">teaching</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#honors">honors</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#talks">talks</a></li>
           <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#service">service</a></li>
@@ -69,10 +100,7 @@
             <span>I&rsquo;m on the 2026&ndash;27 faculty job market.</span>
           </div>
           <p class="masthead-bio">
-            I am a Ph.D. candidate in the School of Advertising &amp; Public Relations at UT Austin.
-            My research examines the psychological and social functions of emotion in strategic communication:
-            how emotion shapes persuasion and trust, and how these processes change as AI assumes communicative
-            roles traditionally performed by humans.
+            I study how emotion shapes persuasion and trust in advertising and public relations. My dissertation asks when consumers find it appropriate for an AI agent to express emotions on a brand’s behalf.
           </p>
           <div class="profile-icons mt-2">
             <a class="profile-link" href="mailto:jino9576@utexas.edu" title="Email"><i class="fas fa-envelope"></i> jino9576@utexas.edu</a>
@@ -90,38 +118,16 @@
 </header>
 
 <!-- Selected News -->
-<section class="page-section" id="news">
-  <div class="container">
-    <div class="row">
-      <div class="col-sm-12">
-        <h3 class="section-heading"><i class="fa fa-newspaper" aria-hidden="true"></i> SELECTED NEWS</h3>
-        <ul class="research-list">
-          <li><strong>Dec 2026:</strong> Working with <a href="https://kyoungjunpark.github.io/" target="_blank" rel="noopener noreferrer">Kyoungjun Park</a> on a project on paralinguistic emotion in audio LLMs, with a manuscript to be released soon.</li>
-          <li><strong>Dec 2026:</strong> Our article on human vs. AI sources in crisis communication was published in <em>Public Relations Review</em>.</li>
-          <li><strong>Jul 2026:</strong> Presented our work on human, AI, and human&ndash;AI crisis responses at AEJMC in New Orleans.</li>
-          <li><strong>Jun 2026:</strong> Our article on AI bylines and news perception was published in <em>Computers in Human Behavior</em>.</li>
-          <li><strong>May 2026:</strong> Our article on leadership motivating language in CSA appears in <em>International Journal of Business Communication</em> (OnlineFirst).</li>
-          <li><strong>Spring 2026:</strong> Taught ADV 319 (Psychology of Advertising) as Instructor of Record (overall rating: 4.6/5.0).</li>
-          <li><strong>Mar 2026:</strong> Our article on AI-driven empathy in healthcare chatbots was published in <em>Asia Marketing Journal</em>.</li>
-          <li><strong>Jan 2026:</strong> Served as a panelist at the Korean American Communication Association conference in Hawaii.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="page-section" id="research">
   <div class="container">
     <div class="row">
       <div class="col-sm-12">
         <h3 class="section-heading"><i class="fa fa-book" aria-hidden="true"></i> RESEARCH</h3>
-        <div class="research-summary mb-5">
+        <div class="research-summary mb-4">
           <p style="font-size: 1.1rem; line-height: 1.6;">
-            My work studies <strong>how emotion shapes persuasion and trust in strategic communication</strong>,
-            and <strong>how those processes change when AI takes on human communicative roles</strong>.
-            Drawing on social identity and mind perception theories, I use experiments and surveys to examine
-            beliefs about human distinctiveness and AI&rsquo;s emotional capacities. Representative topics:
+            I use experiments and surveys to study how people respond to the same message when they believe it came from a person or an AI system. I’m particularly interested in how beliefs about AI’s capacity for emotion shape trust.
           </p>
+        <details><summary>Research topics and projects</summary>
           <ul class="research-list">
   <li>
     <strong>Emotional AI in brand communication</strong>
@@ -140,8 +146,7 @@
     (manuscript under review; systematic review in preparation)
   </li>
           </ul>
-        </div>
-
+</details></div>
         <h4 class="subsection-heading">Publications</h4>
         <p class="details subsection-note">
           Full list on
@@ -242,7 +247,98 @@
     </div>
   </div>
 </section>
-        <!-- Education -->
+        <section class="page-section" id="teaching">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-12">
+                <h3 class="section-heading"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> TEACHING</h3>
+<p class="details subsection-note">At UT Austin, I teach Psychology of Advertising, where students apply consumer psychology to advertising strategy.</p>
+                <ul class="cv-list">
+                  <li class="cv-group">
+                    <div class="cv-group-label">Instructor of Record</div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV319</span>Psychology of Advertising</span>
+                      <span class="cv-date">Fall 2026</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV319</span>Psychology of Advertising</span>
+                      <span class="cv-date">Spring 2026</span>
+                    </div>
+                    <div class="cv-sub">Overall instructor rating: 4.6/5.0</div>
+                  </li>
+                  <li class="cv-group">
+                    <div class="cv-group-label">Teaching Assistant</div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
+                      <span class="cv-date">Fall 2025</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADVF344K</span>Advertising Research</span>
+                      <span class="cv-date">Summer 2025</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV339L</span>Brand Storytelling</span>
+                      <span class="cv-date">Spring 2025</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV339K</span>Digital Graphic Communication</span>
+                      <span class="cv-date">Fall 2024</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADVS378</span>Pop Star Activism</span>
+                      <span class="cv-date">Summer 2024</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
+                      <span class="cv-date">Spring 2024</span>
+                    </div>
+                  </li>
+                  <li class="cv-entry">
+                    <div class="cv-row">
+                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
+                      <span class="cv-date">Fall 2023</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+<section class="page-section" id="news">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-12">
+        <h3 class="section-heading"><i class="fa fa-newspaper" aria-hidden="true"></i> SELECTED NEWS</h3>
+        <ul class="research-list">
+          <li><strong>Dec 2026:</strong> I’m working with <a href="https://kyoungjunpark.github.io/" target="_blank" rel="noopener noreferrer">Kyoungjun Park</a> on paralinguistic emotion in audio language models.</li>
+          <li><strong>Dec 2026:</strong> Our article on human vs. AI sources in crisis communication was published in <em>Public Relations Review</em>.</li>
+          <li><strong>Jul 2026:</strong> Presented our work on human, AI, and human&ndash;AI crisis responses at AEJMC in New Orleans.</li>
+          <li><strong>Jun 2026:</strong> Our article on AI bylines and news perception was published in <em>Computers in Human Behavior</em>.</li>
+        </ul><details><summary>Earlier news</summary><ul class="research-list">          <li><strong>May 2026:</strong> Our article on leadership motivating language in CSA appears in <em>International Journal of Business Communication</em> (OnlineFirst).</li>
+          <li><strong>Spring 2026:</strong> Taught ADV 319 (Psychology of Advertising) as Instructor of Record (overall rating: 4.6/5.0).</li>
+          <li><strong>Mar 2026:</strong> Our article on AI-driven empathy in healthcare chatbots was published in <em>Asia Marketing Journal</em>.</li>
+          <li><strong>Jan 2026:</strong> Served as a panelist at the Korean American Communication Association conference in Hawaii.</li>
+        </ul></details>
+      </div>
+    </div>
+  </div>
+</section>
         <section class="page-section" id="education">
           <div class="container">
             <div class="row">
@@ -317,79 +413,6 @@
   </div>
 </section>
         <!-- Teaching -->
-        <section class="page-section" id="teaching">
-          <div class="container">
-            <div class="row">
-              <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> TEACHING</h3>
-                <p class="details subsection-note">Instructor of Record and Teaching Assistant at UT Austin.</p>
-                <ul class="cv-list">
-                  <li class="cv-group">
-                    <div class="cv-group-label">Instructor of Record</div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV319</span>Psychology of Advertising</span>
-                      <span class="cv-date">Fall 2026</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV319</span>Psychology of Advertising</span>
-                      <span class="cv-date">Spring 2026</span>
-                    </div>
-                    <div class="cv-sub">Overall instructor rating: 4.6/5.0</div>
-                  </li>
-                  <li class="cv-group">
-                    <div class="cv-group-label">Teaching Assistant</div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
-                      <span class="cv-date">Fall 2025</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADVF344K</span>Advertising Research</span>
-                      <span class="cv-date">Summer 2025</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV339L</span>Brand Storytelling</span>
-                      <span class="cv-date">Spring 2025</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV339K</span>Digital Graphic Communication</span>
-                      <span class="cv-date">Fall 2024</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADVS378</span>Pop Star Activism</span>
-                      <span class="cv-date">Summer 2024</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
-                      <span class="cv-date">Spring 2024</span>
-                    </div>
-                  </li>
-                  <li class="cv-entry">
-                    <div class="cv-row">
-                      <span><span class="course-code">ADV353</span>Advertising and Public Relations Law and Ethics</span>
-                      <span class="cv-date">Fall 2023</span>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <!-- Awards & Honors -->
         <section class="page-section" id="honors">
