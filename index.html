@@ -55,9 +55,13 @@ header.masthead .col-md-7 {text-align:left}
  .profile-icons,.job-market-box {justify-content:flex-start}
  .job-market-box,.masthead-bio {margin-left:0}
 @media(min-width:992px){
+ #mainNav > .container, header.masthead > .container, .page-section > .container {max-width:min(94%,1040px);margin-inline:auto}
+ #mainNav .navbar-nav .nav-item {margin-right:0}
+ #mainNav .navbar-nav .nav-link {padding-inline:clamp(.45rem,.85vw,.85rem);font-size:.875rem;white-space:nowrap}
+ #mainNav .navbar-nav .nav-item:last-child .nav-link {padding-right:0}
  header.masthead .col-md-7 {flex:0 0 calc(36rem + 30px);max-width:calc(36rem + 30px)}
  header.masthead .profile {flex:1;max-width:none}
- header.masthead .profile img {margin-left:2rem}
+ header.masthead .profile img {margin-inline:auto}
 }
 @media(max-width:767.98px){
  header.masthead .col-md-7,header.masthead .masthead-heading.name,header.masthead .masthead-subheading,header.masthead .masthead-bio {text-align:center}
