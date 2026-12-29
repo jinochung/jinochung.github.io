@@ -110,9 +110,9 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
 #research .pub-venue {font-weight:500}
 #talks .earlier-talks:not([open]) > ul {display:none}
 #talks .earlier-talks[open] > ul {display:block}
-#talks .earlier-talks > summary {display:list-item;width:fit-content;padding:.65rem 1rem;text-align:left;border:1px solid currentColor;border-radius:4px;cursor:pointer}
-#talks .earlier-talks > summary:hover {background:#f1f6fa}
-.earlier-talks:not([open]) .collapse-label,.earlier-talks[open] .expand-label {display:none}
+#talks .earlier-talks > summary {display:list-item;width:fit-content;padding:.4rem 0;text-align:left;color:#59636d;font-size:.92rem;font-weight:400;cursor:pointer}
+#talks .earlier-talks > summary::marker {font-size:.76em}
+#talks .earlier-talks > summary:hover {text-decoration:underline}
 </style>
 </head>
 <body id="page-top">
@@ -527,7 +527,7 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
                   </li>
                 </ul>
                 <details class="earlier-talks">
-                  <summary><span class="expand-label">Show 7 earlier presentations</span><span class="collapse-label">Hide earlier presentations</span></summary>
+                  <summary>Earlier presentations</summary>
                   <ul class="cv-list">
                     <li class="cv-entry bordered">
                     <div class="cv-row">
