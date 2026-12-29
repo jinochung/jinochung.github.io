@@ -108,7 +108,11 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
 #research .pub-authors {margin-top:.5rem}
 #research .pub-meta {margin-top:.18rem}
 #research .pub-venue {font-weight:500}
-.earlier-talks > summary {display:list-item;padding:.8rem 0;text-align:left}
+#talks .earlier-talks:not([open]) > ul {display:none}
+#talks .earlier-talks[open] > ul {display:block}
+#talks .earlier-talks > summary {display:list-item;width:fit-content;padding:.65rem 1rem;text-align:left;border:1px solid currentColor;border-radius:4px;cursor:pointer}
+#talks .earlier-talks > summary:hover {background:#f1f6fa}
+.earlier-talks:not([open]) .collapse-label,.earlier-talks[open] .expand-label {display:none}
 </style>
 </head>
 <body id="page-top">
@@ -523,7 +527,7 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
                   </li>
                 </ul>
                 <details class="earlier-talks">
-                  <summary>Earlier presentations (7)</summary>
+                  <summary><span class="expand-label">Show 7 earlier presentations</span><span class="collapse-label">Hide earlier presentations</span></summary>
                   <ul class="cv-list">
                     <li class="cv-entry bordered">
                     <div class="cv-row">
