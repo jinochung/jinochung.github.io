@@ -72,6 +72,14 @@ header.masthead .col-md-7 {text-align:left}
  .page-section {padding:2rem 0}
  .cv-row {flex-wrap:wrap}
 }
+.research-interests {display:grid;grid-template-columns:1fr;gap:2rem;margin:2rem 0 2.5rem;text-align:left}
+.research-interests span {color:#994500;font:700 .88rem/1.4 system-ui,sans-serif;letter-spacing:.12em}
+.research-interests h4 {font:normal 1.48rem/1.28 Georgia,serif;color:#19364a;text-wrap:balance;margin:.65rem 0 .85rem}
+.research-interests p {font:400 1.04rem/1.68 system-ui,sans-serif;color:#455561;margin:0}
+@media(min-width:992px){
+ .research-interests {grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(2rem,3vw,2.75rem)}
+ .research-interests h4 {min-height:2.56em}
+}
 </style>
 </head>
 <body id="page-top">
@@ -131,31 +139,24 @@ header.masthead .col-md-7 {text-align:left}
   <div class="container">
     <div class="row">
       <div class="col-sm-12">
-        <h3 class="section-heading"><i class="fa fa-book" aria-hidden="true"></i> RESEARCH</h3>
-        <div class="research-summary mb-4">
-          <p style="font-size: 1.1rem; line-height: 1.6;">
-            I use experiments and surveys to study how people respond to the same message when they believe it came from a person or an AI system. I’m particularly interested in how beliefs about AI’s capacity for emotion shape trust.
-          </p>
-        <details><summary>Research topics and projects</summary>
-          <ul class="research-list">
-  <li>
-    <strong>Emotional AI in brand communication</strong>
-    (dissertation; manuscript in preparation)
-  </li>
-  <li>
-    <strong>AI sources, trust, and news/crisis communication</strong>
-    (Computers in Human Behavior '26, Public Relations Review '26)
-  </li>
-  <li>
-    <strong>Empathy in AI and intergroup contexts</strong>
-    (Asia Marketing Journal '26, Korean J. Social &amp; Personality Psychology '22)
-  </li>
-  <li>
-    <strong>Emotional appeals in health and persuasive communication</strong>
-    (manuscript under review; systematic review in preparation)
-  </li>
-          </ul>
-</details></div>
+        <h3 class="section-heading">Research Interests</h3>
+        <div class="research-interests">
+          <div>
+            <span aria-hidden="true">01</span>
+            <h4>Consumer Emotions and Persuasion</h4>
+            <p>How do consumers’ emotional states shape their responses to advertising? When does matching message strategies to these emotions enhance persuasion?</p>
+          </div>
+          <div>
+            <span aria-hidden="true">02</span>
+            <h4>Emotional Expression in Human–AI Interaction</h4>
+            <p>Why are some emotions perceived as uniquely human? How do these perceptions shape whether people find AI’s emotional expressions appropriate and genuine?</p>
+          </div>
+          <div>
+            <span aria-hidden="true">03</span>
+            <h4>Empathy and Trust in Communication</h4>
+            <p>When does a communicator’s ability to convey empathy and care matter most? How does the use of AI in these situations shape public trust in organizations?</p>
+          </div>
+        </div>
         <h4 class="subsection-heading">Publications</h4>
         <p class="details subsection-note">
           Full list on
