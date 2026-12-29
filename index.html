@@ -109,11 +109,11 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
 #research .pub-authors {margin-top:.5rem}
 #research .pub-meta {margin-top:.18rem}
 #research .pub-venue {font-weight:500}
-#talks .earlier-talks:not([open]) > ul {display:none}
-#talks .earlier-talks[open] > ul {display:block}
-#talks .earlier-talks > summary {display:list-item;width:fit-content;padding:.4rem 0;text-align:left;color:#59636d;font-size:.92rem;font-weight:400;cursor:pointer;text-decoration:underline dotted;text-underline-offset:.3em;text-decoration-thickness:1px}
-#talks .earlier-talks > summary::marker {font-size:.76em}
-#talks .earlier-talks > summary:hover {text-decoration:underline}
+:is(#talks .earlier-talks, #news .earlier-news):not([open]) > ul {display:none}
+:is(#talks .earlier-talks, #news .earlier-news)[open] > ul {display:block}
+:is(#talks .earlier-talks, #news .earlier-news) > summary {display:list-item;width:fit-content;padding:.4rem 0;text-align:left;color:#59636d;font-size:.92rem;font-weight:400;cursor:pointer;text-decoration:underline dotted;text-underline-offset:.3em;text-decoration-thickness:1px}
+:is(#talks .earlier-talks, #news .earlier-news) > summary::marker {font-size:.76em}
+:is(#talks .earlier-talks, #news .earlier-news) > summary:hover {text-decoration:underline}
 </style>
 </head>
 <body id="page-top">
@@ -367,7 +367,7 @@ header.masthead .masthead-bio {font:400 1rem/1.75 "DM Sans",Arial,sans-serif;let
           <li><strong>Dec 2026:</strong> Our article on human vs. AI sources in crisis communication was published in <em>Public Relations Review</em>.</li>
           <li><strong>Aug 2026:</strong> Presented our work on human, AI, and human&ndash;AI crisis responses at AEJMC in New Orleans.</li>
           <li><strong>Jun 2026:</strong> Our article on AI bylines and news perception was published in <em>Computers in Human Behavior</em>.</li>
-        </ul><details><summary>Earlier news</summary><ul class="research-list">          <li><strong>May 2026:</strong> Our article on leadership motivating language in CSA appears in <em>International Journal of Business Communication</em> (OnlineFirst).</li>
+        </ul><details class="earlier-news"><summary>Earlier news</summary><ul class="research-list">          <li><strong>May 2026:</strong> Our article on leadership motivating language in CSA appears in <em>International Journal of Business Communication</em> (OnlineFirst).</li>
           <li><strong>Spring 2026:</strong> Taught ADV 319 (Psychology of Advertising) as Instructor of Record (overall rating: 4.6/5.0).</li>
           <li><strong>Mar 2026:</strong> Our article on AI-driven empathy in healthcare chatbots was published in <em>Asia Marketing Journal</em>.</li>
           <li><strong>Jan 2026:</strong> Served as a panelist at the Korean American Communication Association conference in Hawaii.</li>
