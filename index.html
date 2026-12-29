@@ -26,28 +26,32 @@
   <script src="https://use.fontawesome.com/releases/v5.12.1/js/all.js" crossorigin="anonymous"></script>
 
   <!-- Google fonts-->
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-  <link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
-  <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Lora:wght@400;500;600&amp;display=swap" rel="stylesheet" />
   <!-- Core theme CSS (includes Bootstrap)-->
   <link href="css/styles.css" rel="stylesheet" />
   <link href="css/custom.css" rel="stylesheet" />
 <style>
 /* Academic profile */
+body, .job-market-box, #mainNav .navbar-toggler, #mainNav .navbar-brand,
+#mainNav .navbar-nav .nav-item .nav-link, .footer {font-family:"DM Sans",system-ui,sans-serif}
+.page-section .subsection-heading {font:500 1.55rem/1.35 "Lora",Georgia,serif;text-transform:none;letter-spacing:normal}
+@media(min-width:992px){#research.page-section {padding-block:4rem}}
 body {color:#192e40;overflow-wrap:anywhere}
 header.masthead {background:#f1f6fa;color:#192e40;border-bottom:1px solid #dae5ed}
-header.masthead .masthead-heading.name {color:#000;text-align:left;font:normal clamp(2.25rem,3.4vw,2.625rem)/1.15 Georgia,serif;letter-spacing:-.04em;margin-bottom:1rem;text-transform:none}
-header.masthead .masthead-subheading {text-align:left;margin-inline:0;font:500 1.12rem/1.55 system-ui,sans-serif;margin-bottom:1rem}
-.masthead-bio {font:normal 1.19rem/1.6 Georgia,serif;margin:1rem auto;max-width:36rem}
+header.masthead .masthead-heading.name {color:#000;text-align:left;font:normal clamp(2.25rem,3.4vw,2.625rem)/1.15 "Lora",Georgia,serif;letter-spacing:-.025em;margin-bottom:1rem;text-transform:none}
+header.masthead .masthead-subheading {text-align:left;margin-inline:0;font:500 1.12rem/1.55 "DM Sans",system-ui,sans-serif;margin-bottom:1rem}
+.masthead-bio {font:normal 1.13rem/1.65 "DM Sans",system-ui,sans-serif;margin:1rem auto;max-width:36rem}
 .job-market-box {background:none;border:0;padding:0;font-size:.91rem;color:#914000}
 .profile-icons {align-items:center;gap:.6rem 1rem}
-.profile-link {font:600 .98rem system-ui,sans-serif}
+.profile-link {font:600 .98rem "DM Sans",system-ui,sans-serif}
 a.profile-link[title^="Curriculum"] {background:#19364a;color:white;padding:.52rem .9rem;border-radius:4px}
 header.masthead .profile img {width:220px;max-width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:center;display:block;margin:auto}
 .page-section {padding:3rem 0;border-bottom:1px solid #e2e6e9}
-.page-section h3.section-heading {font:bold 1.35rem/1.4 system-ui,sans-serif;letter-spacing:.08em;color:#19364a;margin-bottom:1.4rem}
+.page-section h3.section-heading {font:400 clamp(1.75rem,2.5vw,2rem)/1.3 "Lora",Georgia,serif;letter-spacing:-.015em;text-transform:none;color:#19364a;margin-bottom:1.4rem}
 .section-heading svg,.section-heading i {display:none}
-.pub-title {font:600 1.12rem/1.45 system-ui,sans-serif}
+.pub-title {font:600 1.12rem/1.45 "DM Sans",system-ui,sans-serif}
 #teaching .cv-list>li:nth-child(3) .cv-sub,summary {color:#914000;font-weight:600}
 summary {cursor:pointer}
 :focus-visible {outline:3px solid #bf5700;outline-offset:4px}
@@ -72,13 +76,20 @@ header.masthead .col-md-7 {text-align:left}
  .page-section {padding:2rem 0}
  .cv-row {flex-wrap:wrap}
 }
-.research-interests {display:grid;grid-template-columns:1fr;gap:2rem;margin:2rem 0 2.5rem;text-align:left}
-.research-interests span {color:#994500;font:700 .88rem/1.4 system-ui,sans-serif;letter-spacing:.12em}
-.research-interests h4 {font:normal 1.48rem/1.28 Georgia,serif;color:#19364a;text-wrap:balance;margin:.65rem 0 .85rem}
-.research-interests p {font:400 1.04rem/1.68 system-ui,sans-serif;color:#455561;margin:0}
+.research-interests {display:grid;grid-template-columns:1fr;gap:2rem;margin:2.65rem 0 3.5rem;text-align:left}
+.research-interests span {color:#994500;font:600 .88rem/1.4 "DM Sans",system-ui,sans-serif;letter-spacing:.12em}
+.research-interests h4 {font:normal 1.35rem/1.38 "Lora",Georgia,serif;color:#19364a;text-wrap:balance;margin:.8rem 0 1rem}
+.research-interests p {font:400 1.065rem/1.78 "DM Sans",system-ui,sans-serif;color:#455561;margin:0}
 @media(min-width:992px){
  .research-interests {grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(2rem,3vw,2.75rem)}
- .research-interests h4 {min-height:2.56em}
+ .research-interests h4 {min-height:2.76em}
+}
+@supports (grid-template-rows:subgrid) {
+ @media(min-width:992px){
+  .research-interests {row-gap:0}
+  .research-interests > div {display:grid;grid-row:span 3;grid-template-rows:subgrid}
+  .research-interests h4 {min-height:0}
+ }
 }
 </style>
 </head>
@@ -261,7 +272,7 @@ header.masthead .col-md-7 {text-align:left}
           <div class="container">
             <div class="row">
               <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> TEACHING</h3>
+                <h3 class="section-heading"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Teaching</h3>
 <p class="details subsection-note">At UT Austin, I teach Psychology of Advertising, where students apply consumer psychology to advertising strategy.</p>
                 <ul class="cv-list">
                   <li class="cv-group">
@@ -334,7 +345,7 @@ header.masthead .col-md-7 {text-align:left}
   <div class="container">
     <div class="row">
       <div class="col-sm-12">
-        <h3 class="section-heading"><i class="fa fa-newspaper" aria-hidden="true"></i> SELECTED NEWS</h3>
+        <h3 class="section-heading"><i class="fa fa-newspaper" aria-hidden="true"></i> Selected News</h3>
         <ul class="research-list">
           <li><strong>Dec 2026:</strong> I’m working with <a href="https://kyoungjunpark.github.io/" target="_blank" rel="noopener noreferrer">Kyoungjun Park</a> on paralinguistic emotion in audio language models.</li>
           <li><strong>Dec 2026:</strong> Our article on human vs. AI sources in crisis communication was published in <em>Public Relations Review</em>.</li>
@@ -353,7 +364,7 @@ header.masthead .col-md-7 {text-align:left}
           <div class="container">
             <div class="row">
               <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fa fa-graduation-cap" aria-hidden="true"></i> EDUCATION</h3>
+                <h3 class="section-heading"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Education</h3>
                 <ul class="cv-list">
                   <li class="cv-entry bordered">
                     <div class="cv-row">
@@ -387,7 +398,7 @@ header.masthead .col-md-7 {text-align:left}
     <div class="row">
       <div class="col-sm-12">
         <h3 class="section-heading">
-          <i class="fa fa-briefcase" aria-hidden="true"></i> EXPERIENCE
+          <i class="fa fa-briefcase" aria-hidden="true"></i> Experience
         </h3>
 
         <ul class="cv-list">
@@ -429,7 +440,7 @@ header.masthead .col-md-7 {text-align:left}
           <div class="container">
             <div class="row">
               <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fas fa-award" aria-hidden="true"></i> AWARDS &amp; HONORS</h3>
+                <h3 class="section-heading"><i class="fas fa-award" aria-hidden="true"></i> Awards &amp; Honors</h3>
                 <ul class="cv-list">
                   <li class="cv-entry">
                     <div class="cv-row">
@@ -466,7 +477,7 @@ header.masthead .col-md-7 {text-align:left}
           <div class="container">
             <div class="row">
               <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fas fa-microphone" aria-hidden="true"></i> CONFERENCE PRESENTATIONS</h3>
+                <h3 class="section-heading"><i class="fas fa-microphone" aria-hidden="true"></i> Conference Presentations</h3>
                 <ul class="cv-list">
                   <li class="cv-entry">
                     <div class="cv-row">
@@ -533,7 +544,7 @@ header.masthead .col-md-7 {text-align:left}
           <div class="container">
             <div class="row">
               <div class="col-sm-12">
-                <h3 class="section-heading"><i class="fas fa-users" aria-hidden="true"></i> SERVICE</h3>
+                <h3 class="section-heading"><i class="fas fa-users" aria-hidden="true"></i> Service</h3>
                 <ul class="cv-list">
                   <li class="cv-group">
                     <div class="cv-group-label">Academic Service</div>
